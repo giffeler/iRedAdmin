@@ -1,6 +1,12 @@
+# 3.0
+
+- Add uwsgi and systemd files required by RHEL-family OS 10.
+
 # 2.9
 
 - Update static file handling.
+- Fixed: Removing password scheme prefix may strip leading hash characters.
+  Thanks to Mictronics@GitHub for the report.
 - Fixed: Bypass ADMIN_LOGIN_IP_LIST by posting login credentials.
 - Fixed: SQL backend didn't check GLOBAL_ADMIN_IP_LIST.
   Thanks to kta1kri for the report.
